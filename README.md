@@ -43,8 +43,19 @@ python -B climate.py --gap
 | Market choice | Score 153 of 180 decisions. Withhold 27 because a quote is stale or a comparison is missing. | The simulation contains a weekly price cycle by design. Field performance remains unmeasured. |
 | Climate | The complete series flags a field visit. Removing the final gauge reading withholds the decision. | Thresholds illustrate triage and would need local validation. |
 
-## Earlier work
+## Beyond the five examples
 
-I first explored [Kenyan legislative search](https://github.com/Ric-Royal/Public-Participation) in October 2024. The later CivilBot example focuses on version control and citations. The [original agricultural service](https://github.com/Ric-Royal/saas/tree/main/services/agri-insights) explored price modelling. The new example explicitly pairs the observation date with its future sale date and keeps scoring data separate from the forecast.
+One question connects PressureML to my earlier work. How can a result look right on one test and fail on the next?
 
-I also work on [time-series forecasting](https://github.com/Ric-Royal/forecast) and [product recommendations with Spark](https://github.com/Ric-Royal/Customer-Product-Recommendation).
+- **Forecasting and customer behaviour.** I studied churn at a Kenyan internet provider. A model that looked strong on one group of customers performed much worse on a later group. I also explore [product recommendations with Spark](https://github.com/Ric-Royal/Customer-Product-Recommendation) and the effect of costs on simulated trading decisions.
+- **Games and operations research.** In a railway management game prototype, I modelled freight demand and dispatch in C#. The interesting choice is which order to serve when two routes depend on the same stretch of track.
+- **Health and small-business software.** I have prototyped [hospital workflows](https://github.com/Ric-Royal/MediMesh---Update), [reminders](https://github.com/Ric-Royal/tasktracker) and inventory checks. I am interested in what happens when a task passes from one person to another.
+- **Farming.** My agricultural background also draws me to livestock planning. How much feed will a flock need as the number of sheep and goats changes?
+
+### Earlier public work
+
+| Year | What I explored |
+| --- | --- |
+| 2024 | [Agricultural prices](https://github.com/Ric-Royal/saas/tree/main/services/agri-insights) and [searching Kenyan legislation](https://github.com/Ric-Royal/Public-Participation). These projects preceded the market backtest and the CivilBot example above. |
+| 2022 | [Customer churn, trade and population data](https://github.com/Ric-Royal/FCC-projects). |
+| 2021 | [An interactive forecasting app](https://github.com/Ric-Royal/forecast) that lets a user choose a forecast horizon. |
