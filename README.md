@@ -15,6 +15,14 @@ The dates refer to when I developed the underlying projects. These compact Pytho
 | **December 2024** · Agri-Insights | Does a higher wholesale price cover transport, handling and spoilage? | [Compare maize markets](https://github.com/Ric-Royal/Ric-Royal/blob/master/MARKETS.md) |
 | **September 2024** · Rainfall and vegetation | What changes when a zero reading becomes a missing observation? | [Screen a field](https://github.com/Ric-Royal/Ric-Royal/blob/master/CLIMATE.md) |
 
+### Recent work in 2026
+
+**PressureML** is my most recent focus. I study how machine learning models change after training or compression, and how to check the answers they give. The [sds repository](https://github.com/Ric-Royal/sds) contains the public numerical checker and tests for [PressureML Verify](https://datasds.org/pressureml/).
+
+I also work on collective forecasting. If people give different probabilities for the same event, can we tell whose estimates are well calibrated once the outcome is known? That interest connects my experiments in prediction with my work on customer churn.
+
+My interest in theoretical computer science has its own [research archive](https://github.com/Ric-Royal/pvsnp). In health software, I continued working on [MediMesh](https://github.com/Ric-Royal/MediMesh---Update), a prototype for hospital workflows.
+
 ### Start with a disputed number
 
 Imagine a market bulletin reports that maize prices rose **10%**. The price at the same market went from KES 40 to 48 per kilogram. That is a **20%** rise. A neighbouring market quotes KES 44. Switching markets would reproduce the 10% claim while breaking the comparison.
@@ -49,7 +57,7 @@ One question connects PressureML to my earlier work. How can a result look right
 
 - **Forecasting and customer behaviour.** I studied churn at a Kenyan internet provider. A model that looked strong on one group of customers performed much worse on a later group. I also explore [product recommendations with Spark](https://github.com/Ric-Royal/Customer-Product-Recommendation) and the effect of costs on simulated trading decisions.
 - **Games and operations research.** In a railway management game prototype, I modelled freight demand and dispatch in C#. The interesting choice is which order to serve when two routes depend on the same stretch of track.
-- **Health and small-business software.** I have prototyped [hospital workflows](https://github.com/Ric-Royal/MediMesh---Update), [reminders](https://github.com/Ric-Royal/tasktracker) and inventory checks. I am interested in what happens when a task passes from one person to another.
+- **Health and small-business software.** I have prototyped [reminders](https://github.com/Ric-Royal/tasktracker), inventory checks and ways to track ownership changes. I am interested in what happens when a task passes from one person to another.
 - **Farming.** My agricultural background also draws me to livestock planning. How much feed will a flock need as the number of sheep and goats changes?
 
 ### Earlier public work
